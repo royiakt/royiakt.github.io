@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Royia Games</title>
+  <meta name="description" content="Official links to Royia mobile games." />
+  <style>
+    :root{
+      --bg:#0b1220; --text:#eaf0ff; --muted:#b9c6ea; --link:#8bb6ff;
+      --border:rgba(255,255,255,.10); --shadow:0 10px 30px rgba(0,0,0,.35);
+      --card: rgba(255,255,255,.04);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background: radial-gradient(1200px 800px at 15% 10%, #14244d 0%, var(--bg) 55%, #070b14 100%);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{color:var(--link); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:980px;margin:0 auto;padding:26px 16px 56px}
+    header{
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      padding:14px 16px; border:1px solid var(--border); border-radius:16px;
+      background: var(--card); box-shadow: var(--shadow); backdrop-filter: blur(6px);
+    }
+    .brand h1{margin:0;font-size:26px;line-height:1.1}
+    .brand p{margin:6px 0 0;color:var(--muted);font-size:14px}
+    nav{
+      display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end;
+    }
+    .btn{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 12px;
+      border-radius:12px;
+      border:1px solid var(--border);
+      background: rgba(0,0,0,.18);
+      color: var(--text);
+      font-weight:600;
+      text-decoration:none;
+      white-space:nowrap;
+    }
+    .btn:hover{background: rgba(255,255,255,.06); text-decoration:none}
+    main{margin-top:16px}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 800px){
+      header{flex-direction:column; align-items:flex-start}
+      nav{justify-content:flex-start}
+      .grid{grid-template-columns: 1fr}
+    }
+    .card{
+      padding:16px;
+      border-radius:16px;
+      border:1px solid var(--border);
+      background: var(--card);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(6px);
+    }
+    .card h2{margin:0 0 6px;font-size:18px}
+    .meta{margin:0;color:var(--muted);font-size:14px}
+    .actions{margin-top:12px; display:flex; gap:10px; flex-wrap:wrap}
+    .tag{
+      display:inline-block;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color: rgba(185,198,234,.95);
+      font-size:12px;
+    }
+    footer{
+      margin-top:18px;
+      text-align:center;
+      color: rgba(185,198,234,.85);
+      font-size:13px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>Royia Games</h1>
+      </div>
+
+      <!-- Menu -->
+      <nav aria-label="Site menu">
+        <a class="btn" href="index.html" aria-current="page">🏠 Home</a>
+        <a class="btn" href="privacy.html">🔒 Privacy Policy</a>
+        <a class="btn" href="terms-of-use.html">📜 Terms of Use</a>
+        <a class="btn" href="mailto:royia.kt@gmail.com">✉️ Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card" aria-label="About Royia">
+        <span class="tag">Studio: Royia</span>
+        <span class="tag">Support: royia.kt@gmail.com</span>
+        <p class="meta" style="margin-top:10px">
+          Browse our games below. For legal pages, use the menu: <strong>Privacy Policy</strong> and <strong>Terms of Use</strong>.
+        </p>
+      </section>
+
+      <section class="grid" aria-label="Game list">
+
+        <!-- Game 1 -->
+        <article class="card">
+          <h2>Happy Bubble Legend</h2>
+          <div class="actions">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=vn.nano.BubbleShooterMagicLand" target="_blank" rel="noopener noreferrer">
+              ▶ Google Play
+            </a>
+          </div>
+        </article>
+
+        <!-- Game 2 -->
+        <article class="card">
+          <h2>Parking Jam: Car Escape</h2>
+          <div class="actions">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.nano.parkingjam.escape" target="_blank" rel="noopener noreferrer">
+              ▶ Google Play
+            </a>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <footer>
+      © <span id="y"></span> Royia. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
