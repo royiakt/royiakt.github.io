@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Dicefall: Pirate Roguelike</title>
+  <style>
+    :root {
+      --bg: #0b1320;
+      --surface: #131f33;
+      --surface-2: #192942;
+      --border: #3b4d6b;
+      --gold: #f4c95d;
+      --text: #eef3fa;
+      --muted: #b7c6db;
+      --link: #7cc4ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #172844 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(244, 201, 93, 0.12);
+      border: 1px solid rgba(244, 201, 93, 0.45);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    nav {
+      margin-top: 16px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    nav a.active {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+    main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      color: var(--gold);
+      border-bottom: 1px solid rgba(59, 77, 107, 0.6);
+      padding-bottom: 6px;
+    }
+    h2:first-child { margin-top: 0; }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--link); }
+    .contact-card {
+      background: var(--surface-2);
+      border: 1px solid var(--gold);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: #151008;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 9px;
+    }
+    .faq-q {
+      font-weight: 700;
+      color: #ffffff;
+      margin: 14px 0 4px;
+    }
+    .faq-a {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">Dicefall: Pirate Roguelike · Player Support</span>
+      <h1>App Support</h1>
+      <p class="meta">Official support page for <strong>Dicefall: Pirate Roguelike</strong> (iOS &amp; Android) by Royia.</p>
+      <nav>
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a class="active" href="./support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="contact-card">
+        <div>
+          <strong style="font-size: 16px; color: #fff;">Need help, found a bug, or have feedback?</strong><br />
+          <span style="font-size: 14px; color: var(--muted);">Direct developer support email: <a href="mailto:royia.kt@gmail.com">royia.kt@gmail.com</a></span>
+        </div>
+        <a class="btn" href="mailto:royia.kt@gmail.com?subject=Dicefall%20Support%20Request">Email Support</a>
+      </div>
+
+      <h2>How to Report an Issue Quickly</h2>
+      <p>When emailing <a href="mailto:royia.kt@gmail.com">royia.kt@gmail.com</a>, please include the following details so we can investigate right away:</p>
+      <ul>
+        <li>Your device model and OS version (e.g., iPhone 15 Pro / iOS 18, Android 15).</li>
+        <li>Game version shown on the Home/Settings screen.</li>
+        <li>The language you are playing in (English, Vietnamese, Simplified Chinese, Japanese, or Korean).</li>
+        <li>What happened and steps to reproduce the issue (screenshots are very helpful!).</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <p class="faq-q">Does Dicefall require an internet connection?</p>
+      <p class="faq-a">No. All gameplay runs 100% offline. Optional internet connectivity is only used for platform achievements or sending anonymous crash/analytics diagnostics when available.</p>
+
+      <p class="faq-q">Are there any ads or in-app purchases?</p>
+      <p class="faq-a">No. Dicefall: Pirate Roguelike is a single-purchase premium game with zero advertisements and zero microtransactions. All ships, buffs, relics, crew, and Infamy tiers are unlocked purely through gameplay.</p>
+
+      <p class="faq-q">How is my progress saved?</p>
+      <p class="faq-a">Your active voyage and meta-progression are saved locally on your device automatically after battles and choices. Uninstalling the app removes local save files.</p>
+
+      <p class="faq-q">How do I request a purchase refund?</p>
+      <p class="faq-a">Store payments and refunds are processed directly by Apple App Store (<a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>) or Google Play.</p>
+
+      <h2>Privacy &amp; Legal</h2>
+      <p>
+        Please review our <a href="./privacy.html">Privacy Policy</a> for details on local saves and Firebase Analytics / Crashlytics diagnostics.
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 Royia &mdash; Dicefall: Pirate Roguelike (<code>com.nano.dicefall</code>)
+    </footer>
+  </div>
+</body>
+</html>

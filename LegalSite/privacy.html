@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Dicefall: Pirate Roguelike</title>
+  <style>
+    :root {
+      --bg: #0b1320;
+      --surface: #131f33;
+      --surface-2: #192942;
+      --border: #3b4d6b;
+      --gold: #f4c95d;
+      --text: #eef3fa;
+      --muted: #b7c6db;
+      --link: #7cc4ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #172844 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(244, 201, 93, 0.12);
+      border: 1px solid rgba(244, 201, 93, 0.45);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    nav {
+      margin-top: 16px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    nav a.active {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+    main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      color: var(--gold);
+      border-bottom: 1px solid rgba(59, 77, 107, 0.6);
+      padding-bottom: 6px;
+    }
+    h2:first-child { margin-top: 0; }
+    p { margin: 0 0 14px; color: var(--text); }
+    ul { margin: 0 0 16px; padding-left: 22px; }
+    li { margin-bottom: 8px; color: var(--text); }
+    a { color: var(--link); }
+    .callout {
+      background: rgba(244, 201, 93, 0.08);
+      border: 1px solid rgba(244, 201, 93, 0.35);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">Dicefall: Pirate Roguelike · com.nano.dicefall</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>Developer:</strong> Royia &nbsp;|&nbsp; <strong>Support:</strong> <a href="mailto:royia.kt@gmail.com">royia.kt@gmail.com</a> &nbsp;|&nbsp; <strong>Last Updated:</strong> December 6, 2026</p>
+      <nav>
+        <a href="./index.html">Overview</a>
+        <a class="active" href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains how <strong>Royia</strong> ("we", "us", or "our") handles information in connection with the mobile game
+        <strong>Dicefall: Pirate Roguelike</strong> (Bundle/Package ID: <code>com.nano.dicefall</code>, the "Game") on iOS and Android.
+      </p>
+      <p>
+        Dicefall: Pirate Roguelike is a paid, single-player tactical dice roguelike that can be played offline. The Game does not require account registration,
+        does not display third-party advertisements, and does not contain in-app purchases.
+      </p>
+
+      <h2>2. Information Collected via Firebase Analytics &amp; Crashlytics</h2>
+      <p>
+        To understand how players experience the Game, diagnose crashes, and improve stability and gameplay balance, the Game may integrate
+        <strong>Google Firebase Analytics</strong> and <strong>Google Firebase Crashlytics</strong>.
+      </p>
+      <p>When enabled, these services may automatically collect limited technical and gameplay diagnostic information, including:</p>
+      <ul>
+        <li><strong>Gameplay &amp; Product Interaction Events (Usage Data):</strong> Anonymous in-game actions such as run starts, battles completed, ship/loadout choices, progression milestones, and session duration.</li>
+        <li><strong>Crash Logs &amp; Performance Diagnostics:</strong> Stack traces, crash state metadata, device model, operating system version, app version, language setting, and approximate timestamp at the moment an error occurs.</li>
+        <li><strong>Anonymous App/Device Identifiers:</strong> Pseudonymous Firebase installation or app-instance identifiers used solely to group diagnostics and measure aggregate gameplay trends (not to identify you personally).</li>
+      </ul>
+      <div class="callout">
+        <strong>Offline Play Behavior:</strong> Because Dicefall can be played offline, diagnostic or gameplay events may be queued locally on your device and transmitted later when your device regains an internet connection.
+      </div>
+
+      <h2>3. No Advertising, No Cross-App Tracking, and No Sale of Data</h2>
+      <ul>
+        <li>The Game contains <strong>no third-party advertising networks</strong> and <strong>no ad-mediation SDKs</strong>.</li>
+        <li>We do <strong>not</strong> use your data for targeted advertising, cross-app behavioral tracking, or advertising attribution (we do not collect iOS IDFA for ad tracking).</li>
+        <li>We do <strong>not</strong> collect your real name, physical address, phone number, contacts, photos, microphone, or precise GPS location inside the Game.</li>
+        <li>We do <strong>not</strong> sell, rent, or trade any user data to third parties.</li>
+      </ul>
+
+      <h2>4. Local Save Data &amp; Platform Services</h2>
+      <p>
+        Your campaign saves, unlocked ships, meta-progression, and audio/language settings are stored locally on your device.
+      </p>
+      <p>
+        If you sign in to optional platform gaming services provided by your device's operating system (such as <strong>Apple Game Center</strong> or
+        <strong>Google Play Games Services</strong>) for achievements, those services are governed by Apple's or Google's respective privacy policies.
+      </p>
+
+      <h2>5. Third-Party Service Providers</h2>
+      <p>
+        Diagnostics and aggregate gameplay analytics are processed by Google LLC through Firebase solely on our behalf to maintain and improve the Game.
+        You can review Google's privacy practices here:
+      </p>
+      <ul>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        <li>Privacy and Security in Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Dicefall: Pirate Roguelike is intended for a general audience aged 13 and above and is not directed at children under the age of 13 (or the equivalent minimum age in your jurisdiction).
+        We do not knowingly collect personal information from children. If you believe a child has provided personal data to us, please contact us so we can promptly address it.
+      </p>
+
+      <h2>7. Data Retention &amp; Your Choices</h2>
+      <ul>
+        <li><strong>Local Game Saves:</strong> You can delete all locally saved game progress at any time by clearing app storage or uninstalling the Game from your device.</li>
+        <li><strong>Crash &amp; Analytics Data:</strong> Diagnostic logs and aggregate usage statistics are retained only as long as reasonably necessary for bug fixing, stability analysis, and product improvement in accordance with Firebase retention defaults.</li>
+        <li><strong>Inquiries:</strong> If you have questions about your data or wish to request assistance regarding information linked to support emails you sent us, contact <a href="mailto:royia.kt@gmail.com">royia.kt@gmail.com</a>.</li>
+      </ul>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect game updates or legal requirements. Any updates will be posted on this page with an updated "Last Updated" date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions or concerns about this Privacy Policy or the Game, please contact:<br />
+        <strong>Royia</strong><br />
+        Email: <a href="mailto:royia.kt@gmail.com">royia.kt@gmail.com</a>
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 Royia &mdash; Dicefall: Pirate Roguelike (<code>com.nano.dicefall</code>)
+    </footer>
+  </div>
+</body>
+</html>
